@@ -6,3 +6,8 @@ Git-Management is a Command Line Tool based on rust where you can create and man
 ```sh
 gitmgt --help
 ```
+
+#### Set up credentials for github
+```sh
+gitmgt config -u github_username -t personal_access_token
+```
