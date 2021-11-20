@@ -1,21 +1,5 @@
 The main GitHub Commands.
 
-1. [Repository creation](repository-creation)
-2. [Org's repository creation](org's-repository-creation)
-3. [Private repository creation](private-repository-creation)
-4. [Auto init repository creation](auto-init-repository-creation)
-5. [Repository deletion](repository-deletion)
-6. [Org's repository deletion](org's-repository-deletion)
-7. [Repository archiving](repository-archiving)
-8. [Org's repository archiving](org's-repository-archiving)
-9. [Repository's description update](repository's-description-update)
-10. [Repository's visibility update public to private](repository's-visibility-update-public-to-private)
-11. [Repository's visibility update private to public](repository's-visibility-update-private-to-public)
-12. [Create Pull Request](create-pull-request)
-13. [List Pull Request](list-pull-request)
-13. [Merge Pull Request](merge-pull-request)
-14. [Looking for help](looking-for-help)
-
 #### Repository creation
 ```sh
 gitmgt github create -n awesome_repository_name
